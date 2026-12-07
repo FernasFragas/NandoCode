@@ -35,7 +35,7 @@ RUN MODULE_PATH="$(go list -m)" && \
       ./cmd/nandocodego
 
 # Stage 2: Create minimal runtime image
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Install runtime dependencies
 RUN apk add --no-cache ca-certificates
